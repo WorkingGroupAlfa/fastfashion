@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --brand-1: #000;
+  --accent: #0ea5a4;
+}
+body { background-color: #fafafa; }
